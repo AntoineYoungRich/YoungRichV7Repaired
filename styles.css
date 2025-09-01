@@ -1,0 +1,30 @@
+
+body {
+  background-color: #1a0033;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 20px;
+}
+.container {
+  border: 2px solid gold;
+  padding: 20px;
+  border-radius: 10px;
+}
+button {
+  background-color: gold;
+  color: #1a0033;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 10px;
+}
+pre {
+  background-color: black;
+  color: lime;
+  padding: 10px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
